@@ -1,0 +1,9 @@
+{
+  "name": "BolSetu AI",
+  "short_name": "BolSetu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "description": "Your Voice Is Your Business Operating System"
+}

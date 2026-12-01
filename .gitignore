@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# BolSetu local logs and temporary scripts
+*.log
+/fix_*.py
+
+# Local models, backups and generated data
+*.gguf
+*.safetensors
+*.dump
+*.backup
