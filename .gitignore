@@ -49,3 +49,17 @@ next-env.d.ts
 *.safetensors
 *.dump
 *.backup
+
+/generated/prisma
+
+# Local AI coding-agent documentation
+/.agents/
+/.claude/
+/.windsurf/
+
+# Temporary local verification scripts
+/test-auth-db.ts
+/test-email.ts
+/test-neon.ts
+/test-password.ts
+/test-tokens.ts
